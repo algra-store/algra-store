@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta name="google-site-verification" content="aO9h996pZDJr4yIFbdd6Ccup1TI33fJpUOFjWIeAcrQ" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALGRA STORE — Premium Robux Top Up</title>
+<meta name="theme-color" content="#08080b">
+<style>
+:root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10243a;--line:rgba(137,190,235,.18);--blue:#70c7ff;--blue2:#2998e8;--gold:#ffd66b;--muted:#9eb1c5;--white:#f5f9ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 12% 0%,rgba(41,152,232,.18),transparent 34%),radial-gradient(ellipse at 92% 35%,rgba(255,214,107,.08),transparent 28%),var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.14;background-image:linear-gradient(rgba(144,194,235,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(144,194,235,.07) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+.container{width:min(1120px,calc(100% - 36px));margin:auto;position:relative}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(7,17,31,.88);backdrop-filter:blur(18px)}
+.logo{font-weight:950;font-size:25px;letter-spacing:-1.2px;white-space:nowrap}.logo span{color:var(--blue)}
+nav{display:flex;gap:30px}nav a{color:#bdcddd;text-decoration:none;font-weight:700;font-size:13px;transition:.2s}nav a:hover{color:var(--blue)}
+.online{border:1px solid rgba(112,199,255,.3);background:rgba(112,199,255,.08);border-radius:999px;padding:10px 15px;font-weight:850;font-size:11px;letter-spacing:1px;color:#d9f1ff}.online i{display:inline-block;width:7px;height:7px;background:#48dc9a;border-radius:50%;margin-right:8px;box-shadow:0 0 10px #48dc9a}
+.hero{margin-top:22px;border:1px solid rgba(112,199,255,.25);border-radius:25px;overflow:hidden;background:linear-gradient(110deg,#102b47,#0c1c30);box-shadow:0 18px 55px rgba(0,0,0,.25)}.hero img{width:100%;display:block;aspect-ratio:1536/650;object-fit:cover}
+.section{margin-top:24px}.panel{border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,rgba(16,36,58,.97),rgba(10,25,42,.98));box-shadow:0 22px 60px rgba(0,0,0,.2);padding:clamp(22px,4vw,38px)}
+.kicker{display:inline-flex;align-items:center;gap:8px;color:#d9f2ff;background:rgba(41,152,232,.13);border:1px solid rgba(112,199,255,.28);border-radius:999px;padding:8px 13px;font-size:10px;font-weight:900;letter-spacing:1.4px}.kicker:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+h1{font-size:clamp(36px,5.5vw,62px);line-height:1.02;letter-spacing:-2.3px;margin:18px 0 12px;font-weight:950}h1 span{color:var(--blue)}.sub{color:var(--muted);line-height:1.75;font-size:15px;max-width:650px}
+label{display:block;margin:27px 0 10px;font-size:11px;font-weight:900;color:#d8e7f5;letter-spacing:1.2px}input{width:100%;height:56px;border:1px solid rgba(157,194,226,.2);border-radius:14px;background:#091728;color:#fff;padding:0 17px;font-size:15px;outline:none;transition:.2s}input::placeholder{color:#6e8298}input:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(112,199,255,.1)}
+.title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:30px 0 15px}.title h2{margin:0;font-size:21px;letter-spacing:-.5px}.badge{color:var(--gold);font-size:10px;font-weight:900;letter-spacing:.8px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.product{min-height:136px;cursor:pointer;border:1px solid rgba(157,194,226,.16);border-radius:17px;padding:17px 14px;background:linear-gradient(145deg,#10243a,#0b1b2d);transition:transform .2s,border-color .2s,box-shadow .2s;position:relative;overflow:hidden}.product:after{content:"";position:absolute;right:-28px;bottom:-48px;width:100px;height:100px;border-radius:50%;background:rgba(41,152,232,.13);filter:blur(22px);pointer-events:none}.product:hover,.product.active{transform:translateY(-3px);border-color:rgba(112,199,255,.8);box-shadow:0 10px 28px rgba(20,126,205,.15)}.product.active{background:linear-gradient(145deg,#173c5b,#10243a);outline:1px solid rgba(112,199,255,.18)}
+.coin{height:36px;display:flex;align-items:center}.robux-icon{width:38px;height:38px;display:block;object-fit:contain;border-radius:9px}.robux{font-size:14px;font-weight:900;margin-top:10px;color:#f1f7ff}.price{color:var(--gold);font-size:14px;font-weight:850;margin-top:6px}
+.request-note{margin:16px 2px 0;color:#91a7bc;font-size:12px;line-height:1.8}.request-note a{color:var(--blue);font-weight:800;text-decoration:none}.request-note a:hover{text-decoration:underline}
+.total{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding:18px 20px;border:1px solid rgba(157,194,226,.16);border-radius:15px;background:#091728;color:#9eb1c5;font-size:13px}.total strong{color:#fff;font-size:21px;letter-spacing:-.5px}
+.order{margin-top:14px;width:100%;height:58px;border:0;border-radius:14px;background:linear-gradient(100deg,#238bd4,#55b9f4);color:#061526;font-size:13px;font-weight:950;letter-spacing:.7px;cursor:pointer;box-shadow:0 10px 25px rgba(41,152,232,.2);transition:.2s}.order:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.feature{border:1px solid var(--line);border-radius:18px;background:rgba(13,27,45,.88);padding:23px 16px;text-align:left}.feature b{display:block;margin-bottom:6px;font-size:12px;letter-spacing:.3px}.feature span{font-size:11px;color:var(--muted)}.icon{font-size:24px;margin-bottom:12px}
+#faq h2{font-size:20px;letter-spacing:-.4px}footer{text-align:center;color:#71869b;padding:34px 0 48px;font-size:11px;letter-spacing:.3px}
+@media(max-width:800px){nav{display:none}.grid{grid-template-columns:repeat(3,1fr)}.features{grid-template-columns:repeat(2,1fr)}.hero{border-radius:19px}.hero img{aspect-ratio:16/7}}
+@media(max-width:520px){.container{width:calc(100% - 22px)}header{height:68px}.logo{font-size:21px}.online{padding:8px 11px;font-size:10px}.hero{margin-top:12px}.grid{grid-template-columns:repeat(2,1fr);gap:9px}.product{min-height:125px;padding:15px 12px}.sub{font-size:14px}.title h2{font-size:18px}.badge{font-size:9px}.features{gap:9px}.feature{padding:18px 13px}.panel{border-radius:21px}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div class="logo">👑 ALGRA <span>STORE</span></div>
+  <nav><a href="#topup">Top Up</a><a href="#info">Keunggulan</a><a href="#faq">Bantuan</a></nav>
+  <div class="online"><i></i>ONLINE</div>
+</header>
+
+<section class="hero">
+  <img src="banner.png" alt="ALGRA STORE">
+</section>
+
+<section class="section panel" id="topup">
+  <div class="kicker">OFFICIAL TOP UP EXPERIENCE</div>
+  <h1>Top up Robux<br><span>lebih praktis.</span></h1>
+  <div class="sub">Pilih paket Robux yang kamu mau, isi username Roblox, lalu kirim detail pesanan langsung ke admin melalui WhatsApp.</div>
+
+  <label for="username">USERNAME ROBLOX</label>
+  <input id="username" placeholder="Contoh: Player123" autocomplete="off">
+
+  <div class="title">
+    <h2>Pilih Nominal Robux</h2>
+    <div class="badge">✦ PILIH PAKETMU</div>
+  </div>
+
+  <div id="products" class="grid"></div>
+  <p class="request-note">Butuh nominal eceran berapa aja? Bisa request sesuai kebutuhan. <a href="whatsapp://send?phone=6289524703450&amp;text=Halo%20admin%20ALGRA%20STORE%2C%20saya%20mau%20tanya%20nominal%20Robux%20eceran." onclick="openWhatsApp(event, 'Halo admin ALGRA STORE, saya mau tanya nominal Robux eceran.')">Langsung tanya-tanya admin</a>.</p>
+  <div class="total"><span>Total pembayaran</span><strong id="total">Rp 0</strong></div>
+  <button class="order" id="orderBtn">LANJUTKAN ORDER VIA WHATSAPP&nbsp; →</button>
+</section>
+
+<section class="section features" id="info">
+  <div class="feature"><div class="icon">⚡</div><b>PROSES CEPAT</b><span>Langsung diproses</span></div>
+  <div class="feature"><div class="icon">🛡️</div><b>AMAN</b><span>Data terjaga</span></div>
+  <div class="feature"><div class="icon">💸</div><b>HARGA TERBAIK</b><span>Harga bersahabat</span></div>
+  <div class="feature"><div class="icon">👑</div><b>ALGRA STORE</b><span>Siap membantu</span></div>
+</section>
+
+<section class="section panel" id="faq">
+  <h2 style="margin-top:0">Kenapa pilih ALGRA STORE?</h2>
+  <p class="sub" style="font-size:14px">Order simpel, harga transparan, dan langsung terhubung ke admin WhatsApp.</p>
+</section>
+
+<footer id="bantuan">ALGRA STORE © 2026 · Top Up Robux</footer>
+</div>
+
+<script>
+const products=[
+  [10,1700],
+  [15,2500],
+  [20,3500],
+  [25,4500],
+  [30,5500],
+  [35,6000],
+  [40,6800],
+  [45,7500],
+  [50,8500],
+  [55,9500],
+  [60,10500],
+  [65,11500],
+  [70,12000],
+  [75,12500],
+  [80,13600],
+  [85,14500],
+  [90,15500],
+  [100,17000],
+  [200,34000],
+  [300,51000],
+  [400,68000],
+  [500,85000],
+  [1000,170000],
+  [2000,340000],
+  [3000,510000],
+  [4000,680000],
+  [5000,850000]
+];
+
+let selected=null;
+const box=document.getElementById("products");
+const total=document.getElementById("total");
+const rupiah=n=>"Rp "+n.toLocaleString("id-ID");
+
+products.forEach(([robux,price])=>{
+  const card=document.createElement("div");
+  card.className="product";
+  card.innerHTML=`<div class="coin"><img class="robux-icon" src="data:image/webp;base64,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" alt="Logo Algra Store"></div><div class="robux">${robux.toLocaleString("id-ID")} Robux</div><div class="price">${rupiah(price)}</div>`;
+  card.onclick=()=>{
+    document.querySelectorAll(".product").forEach(x=>x.classList.remove("active"));
+    card.classList.add("active");
+    selected={robux,price};
+    total.textContent=rupiah(price);
+  };
+  box.appendChild(card);
+});
+
+function openWhatsApp(event, message){
+  if(event) event.preventDefault();
+  const webUrl="https://wa.me/6289524703450?text="+encodeURIComponent(message);
+  const isAndroid=/Android/i.test(navigator.userAgent);
+
+  if(isAndroid){
+    // Minta Android membuka URL WhatsApp di aplikasi Chrome (bukan browser TikTok).
+    // Jika Chrome tidak tersedia/intent ditolak, Android memakai URL cadangan.
+    const chromeIntent="intent://"+webUrl.replace(/^https?:\/\//,"")+
+      "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+
+      encodeURIComponent(webUrl)+";end";
+    window.location.href=chromeIntent;
+  } else {
+    window.location.href=webUrl;
+  }
+}
+
+document.getElementById("orderBtn").onclick=()=>{
+  const username=document.getElementById("username").value.trim();
+  if(!username)return alert("Masukkan username Roblox terlebih dahulu.");
+  if(!selected)return alert("Pilih nominal Robux terlebih dahulu.");
+
+  const message=`Halo ALGRA STORE, saya mau order Robux.\n\nUsername: ${username}\nNominal: ${selected.robux.toLocaleString("id-ID")} Robux\nTotal: ${rupiah(selected.price)}`;
+  openWhatsApp(null,message);
+};
+</script>
+</body>
+</html>
